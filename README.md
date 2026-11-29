@@ -1,48 +1,118 @@
-# Obafemi AGNOUN
-
-```text
-                                                            obafemi@github ─────────────────────────────────────
-                                                            role=Python backend developer
-                                                            based=Cotonou, Benin · fully remote · GMT+1
-                      .,,,,,,,,,.                           open_to=freelance missions and contracts
-                    .,;irrrriii;:,.                         focus=APIs and platforms built for production
-                   ,;s253hhMMMh35X;,.                       
-                  .:X5533MHSSSGM332;,                       [ selected_work ]
-                  ,i533hHGS####Gh55X:                       EducaPro=CTO · Jan–Oct 2026 · Django · 350+ users · 40 tutors
-                  :233hhhHG#SGHHHh52r.                      Factory app=Oct 2025–Oct 2026 · Django · sales and production
-                  ;5Mh3355MGM5253522s                       1Peu 1Peu=Co-founder & tech lead · Jul–Sep 2026 · entire FastAPI backend
-                  ;5h335MMMGMhM35333s,                      SCAR-SOFT=Nov 2024–Aug 2025 · Django · e-invoicing · Peppol
-                 X53HHGGGMMSShM##SGh5Ai                     
-                 A3hGGGGM553352HGHh25Mr                     [ products ]
-                 :53MHHHMMMMHHhMH32X5A                      Build with Femi=coaching platform
-                  :2hhMh3MHGHM35322X,                       Jeu du Loup=online game
-                   ;hhhhMh3hh33322A;                        
-                    i33hMMh3hh35Xri                         [ toolkit ]
-                     252AXsiii;:;rs                         Backend=Python · Django · FastAPI · Celery · REST · WebSockets
-                   iX23332s:.,;r22Ahi                       Data=PostgreSQL · Redis
-                  X#5235332srXX2522#GX                      Payments=Kkiapay · FeexPay · webhooks · verification · reconciliation
-              .:rAS9GX53335AAA252AG#G#3s;.                  Production=Docker · Nginx · Traefik · GitHub Actions · Cloudflare · Linux
-       :rsA53HGSS9#99HrX552AXX2AXGBGG9999SH3Ar:             Frontend=Next.js · React · TypeScript
-    s3H#9#SS99#99###99GXrAXXXX22G9SS9#S9#9B#99#GhAr.        Also=PHP · Laravel · JavaScript · AdonisJS
-  iGBB9##M5hHGGSGS999999Hhhh3MS99SS99#99#9#S9##9B9##5.      
- X99#S##Sh3hh3hMMMG99999BBGHMM#99999#B999#S9#S#99#9#9G:     [ contact ]
-;99#SS#SHhMMMh33hMhhSBB9GMMMG325S#BS9B9B99S#H#999#SGS#h     email=eagnoun@gmail.com
-.A99#SSGhMM523hh3333h#SGS#Sh#9#HSMhS99999#9SS999#G####A     portfolio=obafemiagnoun.cloud
-  X#9SGMhhh55553333533G9BB#G#99BB9#999999#9HS#9SG9#9#X      linkedin=linkedin.com/in/obafemieuloge
-   :hSHMMM55555553333MBB999#9B9999B99B9999SH#9GH#99H;       github=github.com/ObafemiEuloge
-A,   i2M55335555553333H9B9#S#999999#9#S###SS9HH##HX   .5    
-#hs    ;2XX255553333335hS##G##99999S52AH99G#GMGhr    iH9    public_code=production-kit · deployment and server hardening
-##S5;    ::,ih223h33332AA23G9##99##SHHGS9SSGM5i    iAG9#    
-SS##H2i.     ssAMGM532AXXA53G#9B9#####9#S3Ai,   ,AHG#99#    
-SGGS#Gh5s,.    .;X2XirXXXAh35hSB#SSH35Ar,    :XM#99#SGHM    
-#SGGGGMh3Ais: .         ,;iiri;ri:.      .r5M#99SSSMh35A    
-S9##SGGHM3As2.sAsri:,.             ;is23HGGSSSS###GS#GM;    
-2A252AAXXXsii,:rrrsrr;;:.      .,:i22552AXssXXX22222XXr     
-```
-
-**Projects:** [EducaPro](https://educapro.africa) · [1Peu 1Peu](https://1peu1peu.com) · [Build with Femi](https://buildwithfemi.me) · [Jeu du Loup](https://jeuduloup.fun) · [production-kit](https://github.com/ObafemiEuloge/production-kit)
-
-**Elsewhere:** [Portfolio](https://obafemiagnoun.cloud) · [LinkedIn](https://linkedin.com/in/obafemieuloge) · [Email](mailto:eagnoun@gmail.com)
-
-Most of my client work lives in private repositories.
-
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'DejaVu Sans Mono', Menlo, 'Courier New', monospace" width="1025px" height="590px" viewBox="0 0 1025 590">
+<title>Obafemi AGNOUN — profile card with ASCII portrait</title>
+<style>.key{fill:#953800} .value{fill:#0a3069} .cc{fill:#c2cfde} .add{fill:#1a7f37} .dele{fill:#cf222e} text,tspan{white-space:pre} .art{fill:#24292f;font-size:5px} .info{fill:#24292f;font-size:16px}</style>
+<rect width="1025px" height="590px" fill="#f6f8fa" rx="15"/>
+<text class="art" x="15" y="18.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                        ;rh##99#S99#999#S999B9#9#9#9SBBB#9###99#9#9##SSSSMr,                                      </text>
+<text class="art" x="15" y="23.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                     ,r2S9##9#S9BSS9999#99#99999###9#999B99#99###99#S###S99S3r.                                   </text>
+<text class="art" x="15" y="29.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                   iAHBB9#BB#9##9#9999B9BB&amp;9#9B##9B999#99#9#S9B9S#B#9S#99S#9#M;                                   </text>
+<text class="art" x="15" y="35.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                  ,M999#9B###SS##B999#BB9BBBBB99999&amp;B#999###9BBB999&amp;9#B9#S#9SSM;                                  </text>
+<text class="art" x="15" y="41.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                 ,M9#9999B9#999BBBB9B99999#&amp;B9B9B99&amp;&amp;#9999B9B99&amp;&amp;99B&amp;999999##SSS5;                                </text>
+<text class="art" x="15" y="47.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                ,h#9B#9&amp;999B&amp;BBBBB&amp;9B#BBB#999BB99BBB99B&amp;BB999BB&amp;B&amp;B#&amp;99B99##99#S##;                               </text>
+<text class="art" x="15" y="52.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                               ,h#9999B&amp;9BB&amp;BBBBBBB9BB&amp;BBB9B999BB99#9B999999B&amp;&amp;&amp;&amp;&amp;B99999B99BB9B9SSh:                              </text>
+<text class="art" x="15" y="58.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                             .5###&amp;BBBB&amp;&amp;&amp;&amp;BB&amp;9#999999BB99999999B999B999#99B9BB999BB9B9#9&amp;&amp;&amp;B99B99B#h2.                           </text>
+<text class="art" x="15" y="64.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                            i3#99B&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;9&amp;BB&amp;9B9BBB99999B9999#B99999B99B9B999#9BB&amp;&amp;BBB&amp;BB&amp;B9BB####i                           </text>
+<text class="art" x="15" y="70.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                          .A##9&amp;B9&amp;BB&amp;&amp;&amp;&amp;&amp;@&amp;BB9BB##GHMMMMHHMMHHHSGGHGHG#SSS##99B99BBB99B&amp;B99&amp;BBBB9##SS2                           </text>
+<text class="art" x="15" y="76.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                         .5S#BB&amp;BB&amp;BB&amp;B&amp;&amp;9###Hhh352AXXXXXssssssXssXAXXA2222553MGGG#999B&amp;&amp;BB&amp;B&amp;BBB&amp;9S99S3i                         </text>
+<text class="art" x="15" y="81.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                         ,599#9&amp;B&amp;&amp;&amp;BB&amp;BGh5352AXXsssrrrrrriiiiiiiiiirrrrrssrsXXA2A53hHG#9&amp;&amp;&amp;B&amp;B9B&amp;9BB9#BGX,                       </text>
+<text class="art" x="15" y="87.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                        :H9999BBB&amp;&amp;&amp;&amp;@9h52AAAAXssrrriiiiiii;i;;;;;;iiiiiiirrrrsssXXA2255hS&amp;B&amp;BB99&amp;&amp;9B#S#S9X                       </text>
+<text class="art" x="15" y="93.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       iSS9B9BBB&amp;B&amp;&amp;&amp;S322AXXXsssrrriii;iii;;;;;;;;:;;;ii;iiiirrrrsssXXAA25h#B&amp;BB&amp;B9B&amp;9#S#S:                       </text>
+<text class="art" x="15" y="99.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      ,M99#9#BB&amp;B&amp;&amp;BS52AXXXXsrrrriii;;;;;;;;::::::::::;;;;;iiirrrssssXXAA223SBBB99999B9##Sh:                      </text>
+<text class="art" x="15" y="105.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                     ,M#9B99999&amp;B&amp;&amp;S5AAAXssssrriiii;;;;;::::::::::::::::;;;;iiiirrssssXXXAAA3S#B#99#999B9SSM.                     </text>
+<text class="art" x="15" y="110.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                     ,G#B9BB99&amp;B&amp;&amp;9h2AXXXXssrriiii;;;;;;:::::::::::::::;;;;;;;iiirrsssXXXXAAA3G999B99B&amp;B9B#H,                     </text>
+<text class="art" x="15" y="116.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                     ,G999B&amp;9B99B9G5AXXXXssssriii;;;::;;;::::::,:::::::::;;;;;;iiirrsssXXXXXA5HS99B99BB9999#H:                    </text>
+<text class="art" x="15" y="122.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                     ;##9BB9BBBBBSh2AXXXssssrriii;;;;;::::::,:,,,,::::::::::;;;iirirrssXXXXXA5hG99#9#9999#999s                    </text>
+<text class="art" x="15" y="128.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                    ,SB9B9&amp;9B&amp;B99H5AAXXsssrrriiii;;;;;::::::::,,,,:::::::::;;;;;iirrrrsXXXXAA2hHSS#99BBBB##S#A                    </text>
+<text class="art" x="15" y="134.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                    iS#9B9BB999#SM5AXXXsssrrriiii;;;;;;::::::,,,,,,,:::::::;;;;;iiirrrsssXXAX23MS#99#99B##9##A                    </text>
+<text class="art" x="15" y="139.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                     s9BB999999#Gh2AXsssrrrriiiii;;;;::::::::,,,,,,::::::::;;;;;iiirrrsssXXXA253HS#9999#999#SX                    </text>
+<text class="art" x="15" y="145.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                     ,G9B9B99#BSM52XXXXsrrrriiiii;;::::::::::,,,,,,::::::::::;;;;iiirrrrssXXXAA5MG99#99BBB9#Sr                    </text>
+<text class="art" x="15" y="151.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      3B999BBB9Gh52XXXssrriiiiii;;;;::::::::::,,,,,,::::::::;;;;;iiirrrrsssXXXA23MS999#9&amp;B##S,                    </text>
+<text class="art" x="15" y="157.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                     ,G999B&amp;&amp;B#H5AAXXsssrrii;;;;::::::::::::,,,,,,,::::::::::::;;;;iirrsrsssXsXA23G#9BBB9B993                     </text>
+<text class="art" x="15" y="163.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      29BBBB&amp;BSh2AXXsssrii;;::::::,,,:,,,,,,:,,,,,,:,,,,:,,,:::,::::;iirssssssXX25H##B&amp;9#99#H                     </text>
+<text class="art" x="15" y="168.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      X#B&amp;BB&amp;BS3AXXssrriiii;;iiiiiii;::::,,:,,,,,,,,,,:::;;;;iiirrirsXAsssssssXXA2H#BBB9B&amp;9#;                     </text>
+<text class="art" x="15" y="174.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      r9#9B&amp;&amp;9G5XXXsrrrsXXAAA3522AXAsri;::::,,,,,,,,,:::issrirX35XA2AsXAAAAssXXXA5H#B999&amp;B#H.                     </text>
+<text class="art" x="15" y="180.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       r#9BBB9G2XXssXA2A5AXXAXXAXAXXAXs;::::,,,,,,,,,:::;rXssXXXssXiirsrsrsXsXXXX2H99B&amp;&amp;B992                      </text>
+<text class="art" x="15" y="186.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       ,B9BBB#H2XXXAAAArri;;;;;;;irrrrii;;:::::::,::::;;iirrriii;;::;iiirrrAXAXXA2M#B&amp;BB9#Gi                      </text>
+<text class="art" x="15" y="192.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       ,#99BB#G2XsXXsrrii;;;;::::::;iiiiii;;:::::::::;;;iii;::::::::;;;iiiirsAXsX5MS99B99#H                       </text>
+<text class="art" x="15" y="197.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                        .MB#99G2XsXsrirrrriii;:;;;::::;iii;;::::,:::;;;;;;:::;;;;;::;;iiiiiiirXsX5hS99999G:                       </text>
+<text class="art" x="15" y="203.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                         A9#B9S5XssrirXAA2XssXrrirrii;:irri;:::,,::;;;i;;;;irsXsssrsssXssrriiissX5MS99#BG,                        </text>
+<text class="art" x="15" y="209.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                          X&amp;##92ssrrrX55h5sHHh3hhsXsii;issi;;;::::;ii;iirrirXArAHh3MG3A352Xriirss2GSS9Bh.                         </text>
+<text class="art" x="15" y="215.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                           XS##2ssrssX3hA. ihhr3s  :rsiisr;;;;:::;iiiirrrrrr;. .h5rh3. ;3MAriirrr2SSB&amp;G;                          </text>
+<text class="art" x="15" y="221.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       ,isriH9SXrrrrrrXAAs;,sAss,,:;isrrri;ii;::::;iriirrrsri;;,rXrX;,;XAAriirrrrXS##5ssXr                        </text>
+<text class="art" x="15" y="226.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      ;3AssA2hhrriiiiiirssXXrii;iriiiirriiiii;::::;irriirrii;irriiiirXXsriiiiirrrrhhsrrssA;                       </text>
+<text class="art" x="15" y="232.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      XXsAXsr2srrrii;;iiiiiiiiiii;;iiiii;iii;;::::;irriiiirri;;;;ii;;;iiiiiiiiirrrs2rsXXiXi                       </text>
+<text class="art" x="15" y="238.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      XXrXssXXrsrii;;;;;;;;;;;;;;;ii;;;;iiii;;::::;;irriiiiiii;;;;;;;;;;;;;;iiiirrrXXrsXisr                       </text>
+<text class="art" x="15" y="244.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      sXrXrrAsrsii;;;:::;:::;;;;;;;;;;iiiiii;;::::;;irrrrii;;;;;;;:::::::;;;;iiirrsrXrrXiXr                       </text>
+<text class="art" x="15" y="250.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      ;XrsrrXrsriii;:::::::::;;;;::;;iiiirii;;;:::;;irrrrrii;;::;;;;::::::;;;;iirrsrsiisrA:                       </text>
+<text class="art" x="15" y="255.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       XsrirAsssrii;;;:::::::::::::;iirrrrii;:;::::;;irrrsri;;::::;;;;:::::;;;iirssss;:rAr                        </text>
+<text class="art" x="15" y="261.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       :Ar;rAsssrri;;;;::::::::::::;irrrii;:::::,::::;;iiirri::::::;:::::;;;;iirrssssi;rs.                        </text>
+<text class="art" x="15" y="267.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                        rrrA5XXssrii;;;;;::::::::::;ri;:::,::,,,,,,,:::,::;;i;::,::::;;;;;;iiirrssXs2Aiii                         </text>
+<text class="art" x="15" y="273.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                        :XrXhXsXssriii;;;;:::::::::ii::,:,,,:,..,..,,:,:;;::;i::,::::;;;iiiiirrrssXs3sir:                         </text>
+<text class="art" x="15" y="279.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                         ssr3AsXXsrrrii;;;:;::::,:;i;:;2GMAr;:,,,,,,;r2#BHs;;i:::::::;;;iirrrrrssXXA2irr                          </text>
+<text class="art" x="15" y="284.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                         ;ri2hXXXssrriii;;:::::::;;rrirX3SB#5r;:::;i2S#M2sriri;;:::::;;;irrrrrsssXXhA;i,                          </text>
+<text class="art" x="15" y="290.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                          irXHAXsXsssrri;;;;;:::;;iissr;;irrsXrrrrrsssriirssrii;;;;;;;;iirrsssssXA5HXr:                           </text>
+<text class="art" x="15" y="296.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                          .;sHhXXsssXssrii;;;;;;;;iirrrrrrrrrriiriisXsssrssriiii;;;;iiiiirrsrsssA5Mhi.                            </text>
+<text class="art" x="15" y="302.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                            .AM32Xsssssriiiii;;ii;iiiirrsX232AXssrs2h5X5AsriiiiiiiiiiiirrrrrrssX25M,                              </text>
+<text class="art" x="15" y="308.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                             .M522XXsssrrriiiii;;;iiirXA2335AA2AAAAXAAA22XXsriiiiiiiirrrrrrrsXX2233.                              </text>
+<text class="art" x="15" y="313.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                              232AAXXssrrriiiii;;irsXA2Xri;;;;;;;;;:::;;;isXXriiiiiiiirrrrrsXX225Ss                               </text>
+<text class="art" x="15" y="319.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                              ;M22XXXXsrrriiii;;irXXsi;;;;;;:::,,,:::::;;;;;irrriiiiirrrrssXXA2A3G.                               </text>
+<text class="art" x="15" y="325.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                              .332XAXsssrrrrii;irrsiii;;;;;;:::,,,:,::;;;iiiiiiiiiiirrrssXXAA255G5                                </text>
+<text class="art" x="15" y="331.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                               2M22AXXXssrrri;irrrsssriirrri;;;::;;;iiiiiiirrrrriiiirrsssXA22553#r                                </text>
+<text class="art" x="15" y="337.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                               ,M35AXXXXsrri;irsA52Asrrii;;;i;;;i;;;;;;;iiirsXssrrrirrssXAXA223S3                                 </text>
+<text class="art" x="15" y="342.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                3h3AAXXXsssriirrsssrri;::,,,,,,,,,,,,,:::;irrrrrriiirssXXAAA22hM.                                 </text>
+<text class="art" x="15" y="348.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                ;GM3AAAXXssrriirrsssri;;;:,..........,:;;;irrrrriiirssXXXX252hS5                                  </text>
+<text class="art" x="15" y="354.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                 2Hh2AAXXXssrrrirrsssri;;:,,........,,:;;irrriiiiirrssXXXAA2hGM.                                  </text>
+<text class="art" x="15" y="360.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                 .hM2AAAXXXXssrriiirrssri;;;:,,,,,,::;;iirriiiiiirrssXXXXXA2M3.                                   </text>
+<text class="art" x="15" y="366.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                  .33AXXXAXXXsrrriiiiiiiiirssAAXssriiiii;iiiiiiirsrsssXAsA3MS.                                    </text>
+<text class="art" x="15" y="371.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                    2h5AAAXXXssrrriiiii;;;;;iiiri;i;;;;;;iiiiirrrrrssA2A235M2                                     </text>
+<text class="art" x="15" y="377.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                    ,H3252AXXssrrriiiiii;;;;;;;;;;;;;;;;;iiiiiirrsssX533h553s                                     </text>
+<text class="art" x="15" y="383.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                    .5hM35222AXsrrriiii;;::::::::::::::;;iiiiiirrXA333GM5533s                                     </text>
+<text class="art" x="15" y="389.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                     233hh53h5h2rrsriii;;;:::::::::::::;;iiiiiirsA5MHHM35555s                                     </text>
+<text class="art" x="15" y="395.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                     A2533h3hhGH2sXrrri;;;::::;;:::::::iii;irirsA5hhMh522525r                                     </text>
+<text class="art" x="15" y="400.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                     A2225553HHSG22AsXrrii;;;rrri;ii;;iirsssAA553hM352AA2225s                                     </text>
+<text class="art" x="15" y="406.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                     A2AAA22533G#GhM55AXsssrrAAXXXXAXA2A2hMGSGHMh352AAA22A25X                                     </text>
+<text class="art" x="15" y="412.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                     A2AAAAA2225hHG#SHHMMM33hhMMh3hMHSGG####SGM3352AAAAAAA22A                                     </text>
+<text class="art" x="15" y="418.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                    .2AAAAXXAAAA25hMH9999S#B9##99##99##9SS9#M33222AXXXXXXA222                                     </text>
+<text class="art" x="15" y="424.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                    .2AAAAXXXXXXAA253HGHHGSSSS#SGSGHHSGMHHHh5222AXXXXXXXAA225,                                    </text>
+<text class="art" x="15" y="429.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                    ;2AAAXXssXXXXAA22553h33hhH3332AAAA25522A2AAAXssssXXXAAA25r                                    </text>
+<text class="art" x="15" y="435.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                               ..,:;X2AAXXXsssssXXXAAAA222AAAXXXssrrrsXAAXXAXXAXXssssXXXXAA222h3AX:                               </text>
+<text class="art" x="15" y="441.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                           .iA3H#BBM22AAXXssssrrsssXAXAXXXXXssssssrrrsssssXssssssssssssXXAAA222S@#2s.                             </text>
+<text class="art" x="15" y="447.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                          ,XhBB&amp;&amp;#322AAXXXsssrrrrrrsssXXXsssrrrrrrrrrrrrrrsrsssrrrrrsssXXXAAA225S@Mss.                            </text>
+<text class="art" x="15" y="453.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                         .Xr3@&amp;9H355AAAXXXssrrrrrrrrrrrsrrrriiii;;;;iiiirrrrsrrrrrrrssssXXXXA253h9#ssrrr;,,                       </text>
+<text class="art" x="15" y="458.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                  .:iiXXXXsr2BGM35552AXXssssrrririirrrrrriiiiii;;;;;;iiiirrrrrrrrirrrrssssXXAA533SGssrssX22Xr.                    </text>
+<text class="art" x="15" y="464.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">               .,iA5AAXsssssrMHh5222AXXXssrrrriiiiiiiiiiiiii;;;;;;;;;;;iiiirrrriiirrrrssssXXAA23hS5rssssssXA5Xi:.                 </text>
+<text class="art" x="15" y="470.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">          .,;rssAXAAXsssssssrXHh222AAXsssrrrrriiiiiiiiiiii;;;:::::::::;;;iiiiiiiiirrrrrrsXXXAA25GMssssssssXAAAXAsXsi:,.           </text>
+<text class="art" x="15" y="476.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     .,;rsXXXsrssrAXXssssssssrXM522AXssrrrrrrrriii;iiiiii;;;::::::::::::;;iiiiiiiiiiirrrrssXXXAhHXrrssssssXAAAsXssXXAAXsi:..      </text>
+<text class="art" x="15" y="482.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> .:isXXXXsssssrrsrXAXssrsssssris3h2XXsrrrirriiiiiii;i;;;;;:::::,,,,,::::;;;iiiiiiiiiirrrrrsXXA3HXrrssssssssXXAsXXssXXXXXXXAXsi:.  </text>
+<text class="art" x="15" y="487.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sXsssrrsXssXsrrrssrAXssrrrssssrrr2h2ssrrrriiiiii;;;;;;;;;;::::,:,,,,,::;;;;;i;iiiiiiirrrrsssA3hXrrssssrssssXXXsXsssXXXsXXXXXXAAAXs</text>
+<text class="art" x="15" y="493.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">srrrrrrrsssssrrrrrrsXsrrrrsssssrris22Xrrrriiiiiii;;::::::::::::::,:::::;;;;;;;;iiiiirirrrrsAh3srssssssrsssXXAssXsssXssXXXXXsXXXXXX</text>
+<text class="art" x="15" y="499.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ssssrrrrrrsssrrrrrrisXsrrrrrrrssssrisXAsriiiiiiii;;::::::::,,:,,::::::::::::::;;iiiiiirrsX5hArrrrsssssssssXXXrssssXXXssXXXXXXXXXXX</text>
+<text class="art" x="15" y="505.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sssssrrrrrsssrrrrrrrrXXsrrrrrrrrrrrrrirsXsriiiii;i;;;:::::::,,:,,,::::::::::::;iiiirrrsXA5ArrrrrsrsrrrrssssAssssssssssssXXXXXXXXXX</text>
+<text class="art" x="15" y="511.0" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ssssssrrrrrrrrrrrrrsrisXsrrrrrrrrrrrrrrirrsXssriiii;;::::::::::,::::::::::::;;;iirrsXXA2AsrirrrrsrrrrrrsssXrsssssssssssssXsXXXXXXX</text>
+<text class="art" x="15" y="516.8" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ssssssssrrrrrrrrrrrrrrisssrrrrrrirrrrrrrriirrssXXXsri;::::::::::::::::::::::;;irsA2AAXXrrirrrrrrrrrsrrsssXrrssssssssssssssXXXXXsss</text>
+<text class="art" x="15" y="522.6" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sssssssssssrrrrrrrrrrrrrrsssrrrrrrrririirrirrrirsA2AAsri;;;;::::::::::::;;iirX255AXsrriirrrrrrrrrrrrrsssXrrsssssssrsssssssssXsssss</text>
+<text class="art" x="15" y="528.4" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">sssssssssssssrsrrrrrrrrrrrrssrrrrrrrrrrririrrrrrriiirssssrssXXXXXXssssssssssXXsrrirrrirrrrrrrrrrrrrrssssrrsrrsssssssssssssssssssss</text>
+<text class="art" x="15" y="534.2" textLength="419.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">rrrrrrssssssssssssrrrrrrsrirssssrrrrrrrrrrrrrrrrrsrrriiiriirrrrsssssssrrrriiiiiirrrrrrrrrirrrrrrrrsXssrrssrrssssrssssssssrsssssssr</text>
+<text class="info" x="450" y="30" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan>obafemi@agnoun </tspan><tspan class="cc">──────────────────────────────────────────</tspan></text>
+<text class="info" x="450" y="50" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Role</tspan><tspan>:</tspan><tspan class="cc">........................ </tspan><tspan class="value">Python backend developer</tspan></text>
+<text class="info" x="450" y="70" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Location</tspan><tspan>:</tspan><tspan class="cc">...................... </tspan><tspan class="value">Cotonou, Benin · GMT+1</tspan></text>
+<text class="info" x="450" y="90" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Work.Mode</tspan><tspan>:</tspan><tspan class="cc">............... </tspan><tspan class="value">Remote · freelance contracts</tspan></text>
+<text class="info" x="450" y="130" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan>- Engineering </tspan><tspan class="cc">────────────────────────────────────────</tspan></text>
+<text class="info" x="450" y="150" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Backend</tspan><tspan>:</tspan><tspan class="cc">........... </tspan><tspan class="value">Python · Django · FastAPI · Celery</tspan></text>
+<text class="info" x="450" y="170" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Data</tspan><tspan>:</tspan><tspan class="cc">.............................. </tspan><tspan class="value">PostgreSQL · Redis</tspan></text>
+<text class="info" x="450" y="190" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Payments</tspan><tspan>:</tspan><tspan class="cc">............ </tspan><tspan class="value">Mobile Money · Kkiapay · FeexPay</tspan></text>
+<text class="info" x="450" y="210" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Production</tspan><tspan>:</tspan><tspan class="cc">.................. </tspan><tspan class="value">Docker · Nginx · Traefik</tspan></text>
+<text class="info" x="450" y="230" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Delivery</tspan><tspan>:</tspan><tspan class="cc">......... </tspan><tspan class="value">GitHub Actions · Cloudflare · Linux</tspan></text>
+<text class="info" x="450" y="250" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Frontend</tspan><tspan>:</tspan><tspan class="cc">................ </tspan><tspan class="value">React · Next.js · TypeScript</tspan></text>
+<text class="info" x="450" y="270" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Also</tspan><tspan>:</tspan><tspan class="cc">................... </tspan><tspan class="value">PHP · Laravel · JS · AdonisJS</tspan></text>
+<text class="info" x="450" y="310" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan>- My products </tspan><tspan class="cc">────────────────────────────────────────</tspan></text>
+<text class="info" x="450" y="330" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Build with Femi</tspan><tspan>:</tspan><tspan class="cc">....... </tspan><tspan class="value">Coaching &amp; mentorship platform</tspan></text>
+<text class="info" x="450" y="350" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Jeu du Loup</tspan><tspan>:</tspan><tspan class="cc">.............................. </tspan><tspan class="value">Online game</tspan></text>
+<text class="info" x="450" y="390" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan>- Contact </tspan><tspan class="cc">────────────────────────────────────────</tspan></text>
+<text class="info" x="450" y="410" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Email</tspan><tspan>:</tspan><tspan class="cc">.............................. </tspan><tspan class="value">eagnoun@gmail.com</tspan></text>
+<text class="info" x="450" y="430" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan><tspan>:</tspan><tspan class="cc">............................... </tspan><tspan class="value">Obafemieuloge</tspan></text>
+<text class="info" x="450" y="450" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Website</tspan><tspan>:</tspan><tspan class="cc">.......................... </tspan><tspan class="value">obafemiagnoun.cloud</tspan></text>
+<text class="info" x="450" y="470" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan>:</tspan><tspan class="cc">................................. </tspan><tspan class="value">ObafemiEuloge</tspan></text>
+<text class="info" x="450" y="510" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan>- Public work </tspan><tspan class="cc">────────────────────────────────────────</tspan></text>
+<text class="info" x="450" y="530" textLength="558.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Repository</tspan><tspan>:</tspan><tspan class="cc">....... </tspan><tspan class="value">production-kit · deploy &amp; hardening</tspan></text>
+</svg>
